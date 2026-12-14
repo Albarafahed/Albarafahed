@@ -1,298 +1,203 @@
+ 
+<div align="center">
 
-<p align="center">
-  <img src="Images/github-banner.png" alt="Albara Fahed Alharissy Banner" width="100%">
-</p>
+<img src="Images/github-banner.png" alt="Albara Fahed Alharissy - GitHub Banner" width="100%" />
 
-<h1 align="center">Hi there 👋 I'm Albara Fahed Alharissy</h1>
+# Albara Fahed Alharissy
 
-<h3 align="center">
-Junior C# / .NET Backend Developer
-</h3>
+### Junior C# / .NET Backend Developer
 
-<p align="center">
-Building backend applications and RESTful APIs using
-<strong>C#</strong>, <strong>ASP.NET Core</strong>,
-<strong>Entity Framework Core</strong>, and <strong>SQL Server</strong>.
-</p>
+Building backend applications and RESTful APIs with C#, ASP.NET Core, Entity Framework Core, and SQL Server.
 
-<p align="center">
-  <a href="https://albaradev.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-24E6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/albara-csharp-developer/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Albarafahed">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F766E?style=flat-square)](https://albaradev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-374151?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/albara-csharp-developer/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-374151?style=flat-square&logo=github)](https://github.com/Albarafahed)
+[![Email](https://img.shields.io/badge/Email-Contact-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:alharissyalbara@gmail.com)
+
+</div>
 
 ---
 
-# 🚀 About Me
+## About Me
 
-I'm **Albara Fahed Alharissy**, an Information Technology student at **Al-Jazeera University** and a Junior **C# / .NET Backend Developer**.
+I'm an Information Technology student at Al-Jazeera University with a strong interest in **Backend Development using C# and .NET**.
 
-I focus on building maintainable backend applications, designing RESTful APIs, working with relational databases, and implementing business logic.
+I focus on building practical applications and RESTful APIs, applying software engineering principles to create structured, maintainable, and secure solutions.
 
-My development experience includes:
+My learning journey involves working with:
 
-- Building desktop applications using **C# WinForms** and **ADO.NET**.
-- Developing RESTful APIs using **ASP.NET Core Web API**.
-- Working with **SQL Server**, **Entity Framework Core**, and database design.
-- Applying **Clean Architecture**, **Layered Architecture**, and **3-Tier Architecture**.
-- Implementing authentication, authorization, and API security features.
-- Writing unit and integration tests using **xUnit** and **Moq**.
+- ASP.NET Core Web API and Entity Framework Core.
+- SQL Server, database design, and data access.
+- Clean Architecture and layered software design.
+- Authentication, authorization, and API security.
+- Unit and integration testing.
 
-I'm continuously improving my backend development and software engineering skills through practical projects.
+I continuously improve my skills through independent and academic projects.
 
 ---
 
-# 💻 Tech Stack
+## Technical Skills
 
 ### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio"/>
-</p>
-
-- C#
-- .NET 8
-- ASP.NET Core Web API
-- Entity Framework Core
-- ADO.NET
-- LINQ
-- RESTful APIs
-- JWT Authentication
-- Role-Based Authorization
+![C#](https://img.shields.io/badge/C%23-374151?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-374151?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-374151?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF_Core-374151?style=flat-square)
+![ADO.NET](https://img.shields.io/badge/ADO.NET-374151?style=flat-square)
+![LINQ](https://img.shields.io/badge/LINQ-374151?style=flat-square)
+![REST API](https://img.shields.io/badge/RESTful_APIs-374151?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT_Authentication-374151?style=flat-square)
 
 ### Databases
+![SQL Server](https://img.shields.io/badge/SQL_Server-374151?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-374151?style=flat-square&logo=sqlite&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
-
-- Microsoft SQL Server
-- T-SQL
-- Database Design
-- Entity Relationships
-- Stored Procedures
-- SQLite
+`T-SQL` · `Database Design` · `Stored Procedures` · `Entity Relationships`
 
 ### Software Engineering
+`OOP` · `SOLID Principles` · `Clean Architecture` · `Layered Architecture` · `3-Tier Architecture` · `Repository Pattern` · `Dependency Injection` · `DTOs` · `Separation of Concerns` · `Design Patterns`
 
-- Object-Oriented Programming (OOP)
-- SOLID Principles
-- Clean Architecture
-- Layered Architecture
-- 3-Tier Architecture
-- Repository Pattern
-- Dependency Injection
-- DTOs
-- Separation of Concerns
-- Design Patterns
-
-### Testing & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,visualstudio"/>
-</p>
-
-- Unit Testing
-- Integration Testing
-- xUnit
-- Moq
-- Git & GitHub
-- Visual Studio
-- SQL Server Management Studio
-
+### Tools & Testing
+![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-374151?style=flat-square&logo=visualstudio&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-374151?style=flat-square&logo=swagger&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-374151?style=flat-square)
+![Moq](https://img.shields.io/badge/Moq-374151?style=flat-square)
 
 ---
 
-# 📂 Featured Projects
+## Featured Projects
 
-## 🔐 Student Management API
+### 1. Contacts Management API
 
-A secure Student Management RESTful API built with **C#**, **ASP.NET Core Web API**, **.NET 8**, **SQL Server**, and **ADO.NET**, following a layered architecture.
+A RESTful API built using Clean Architecture, focusing on maintainability, security, and separation of concerns.
 
-**Key Features:**
-- Student management operations.
-- JWT Authentication.
-- Access and Refresh Tokens.
-- Role-Based and Ownership-Based Authorization.
-- Login Rate Limiting.
-- BCrypt Password Hashing.
+**Key Features**
+- ASP.NET Core Web API with .NET 8.
+- Entity Framework Core and SQL Server.
+- Clean Architecture and Repository Pattern.
+- JWT authentication and role-based authorization.
+- DTOs, services, and dependency injection.
+- Exception handling, logging, and auditing.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/ContactsSystemCleanArchitecture)
+
+### 2. Student Management API
+
+A three-tier RESTful API with authentication, authorization, and controlled access to student resources.
+
+**Key Features**
+- ASP.NET Core Web API with .NET 8.
+- SQL Server and ADO.NET.
+- JWT access and refresh tokens.
+- Role-based authorization and resource ownership.
+- BCrypt password hashing and login rate limiting.
 - Asynchronous database operations.
-- Unit and Integration Testing using xUnit and Moq.
+- Unit and integration testing with xUnit and Moq.
 
-**Technologies:** C#, ASP.NET Core Web API, SQL Server, ADO.NET, JWT, xUnit, Moq.
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/StudentsApiThreeTierArchitecture)
 
-🔗 **Repository:**  
-https://github.com/Albarafahed/StudentsApiThreeTierArchitecture
+### 3. DVLD - Driving & Vehicle License Department
 
----
+A desktop application for managing driving license services and related administrative operations.
 
-## 📇 Contacts Management API
+**Key Features**
+- C# Windows Forms.
+- SQL Server and ADO.NET.
+- Three-Tier Architecture.
+- Driver and license management.
+- Local and international license services.
+- Tests, appointments, and application management.
 
-A Contact Management RESTful API developed using **C#**, **ASP.NET Core Web API**, **.NET 8**, **Entity Framework Core**, and **SQL Server**, following Clean Architecture principles.
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/DVLD-Windows-Form-CSharp)
 
-**Key Features:**
-- Contact CRUD operations.
-- Clean Architecture.
-- Repository Pattern.
-- Dependency Injection.
-- DTOs and Application Services.
-- Asynchronous Data Access.
-- JWT Authentication.
-- Role-Based Authorization.
-- Centralized Exception Handling.
-- Logging and Auditing.
+### 4. Clinic Management System
 
-**Technologies:** C#, .NET 8, ASP.NET Core Web API, EF Core, SQL Server, LINQ.
+A desktop application designed to organize clinic operations and manage patient-related information.
 
-🔗 **Repository:**  
-https://github.com/Albarafahed/ContactsSystemCleanArchitecture
+**Key Features**
+- C# Windows Forms.
+- SQL Server and ADO.NET.
+- Three-Tier Architecture.
+- Patient and doctor management.
+- Appointments and visits.
+- Pharmacy, cashier, and medical services.
 
----
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/Clinic-Windows-Form-CSharp)
 
-## 🚗 Drivers & Vehicle Licensing Department (DVLD)
+### 5. Real Estate Management System
 
-A desktop management system developed using **C# WinForms**, **SQL Server**, and **ADO.NET**, following 3-Tier Architecture.
+A desktop application for managing real estate information and related operations.
 
-**Key Features:**
-- Driver Management.
-- License Management.
-- Local and International Licenses.
-- Testing and Appointment Workflows.
-- User Management.
-- Application Management.
+**Technologies:** C# · Windows Forms · SQL Server · ADO.NET · N-Tier Architecture
 
-**Technologies:** C#, WinForms, SQL Server, ADO.NET, 3-Tier Architecture.
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/RealEstateSolution-Windows-Form-CSharp)
 
-🔗 **Repository:**  
-https://github.com/Albarafahed/DVLD-Windows-Form-CSharp
+### 6. Contacts Management Desktop
 
----
+A desktop application for managing contact records using a structured application architecture.
 
-## 🏥 Clinic Management System
+**Technologies:** C# · Windows Forms · SQL Server · ADO.NET · Layered Architecture
 
-A desktop application for managing clinic operations and organizing its main workflows.
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/Contact-Windows-Form-CSharp)
 
-**Key Features:**
-- Patient Management.
-- Doctor Management.
-- Appointments.
-- Visits.
-- Pharmacy.
-- Cashier.
-- Medical Services.
+### 7. Pizza Ordering System
 
-**Technologies:** C#, SQL Server, ADO.NET, 3-Tier Architecture.
+A desktop application for managing pizza orders with JSON-based data persistence.
 
-🔗 **Repository:**  
-https://github.com/Albarafahed/Clinic-Windows-Form-CSharp
+**Technologies:** C# · Windows Forms · JSON · Layered Architecture
+
+[![View Repository](https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Albarafahed/Pizza-Ordering-Management-System--Windows-Form-CSharp)
 
 ---
 
-## 🏠 Real Estate Management System
+## Academic Graduation Project
 
-A property management application built using C# and SQL Server.
+### AI-Driven Enterprise Inventory Management and Analytics System
 
-**Technologies:**
-- C#
-- WinForms
-- SQL Server
-- ADO.NET
-- N-Tier Architecture
+An academic graduation project focused on designing an inventory management and analytics system for the Ministry of Health case study.
 
-🔗 **Repository:**  
-https://github.com/Albarafahed/RealEstateSolution-Windows-Form-CSharp
+**Main Areas**
+- Multi-warehouse and device-based inventory management.
+- Offline-first operations and data synchronization.
+- Centralized inventory management.
+- AI-assisted demand forecasting and anomaly detection.
 
----
+**Planned Technologies:** C# · .NET 8 · ASP.NET Core Web API · SQL Server · SQLite · Entity Framework Core · Python
 
-## 📇 Contacts Management Desktop Application
-
-A desktop CRUD application demonstrating contact management and database operations.
-
-**Technologies:**
-- C#
-- WinForms
-- SQL Server
-- ADO.NET
-- Layered Architecture
-
-🔗 **Repository:**  
-https://github.com/Albarafahed/Contact-Windows-Form-CSharp
+<sub>Current stage: Analysis and system design.</sub>
 
 ---
 
-## 🍕 Pizza Ordering Management System
+## Currently Learning
 
-A desktop ordering application built using C# and WinForms.
-
-**Technologies:**
-- C#
-- WinForms
-- JSON Persistence
-- Layered Architecture
-
-🔗 **Repository:**  
-https://github.com/Albarafahed/Pizza-Ordering-Management-System--Windows-Form-CSharp
+- Advanced ASP.NET Core Web API development.
+- API security and authorization.
+- Automated testing with xUnit and Moq.
+- Docker and application deployment.
+- Software architecture and design patterns.
 
 ---
 
-# 📖 Currently Learning & Improving
+## GitHub Statistics
 
-- ASP.NET Core Backend Development
-- API Security and Authorization
-- Automated Testing
-- Docker
-- Azure and Secrets Management
-- Software Architecture and Design Patterns
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Albarafahed&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
 
-# 📊 GitHub Statistics
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albarafahed&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Albarafahed&show_icons=true&theme=transparent&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albarafahed&layout=compact&theme=transparent&hide_border=true"/>
-</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Albarafahed&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
+
+</div>
 
 ---
 
-# 📈 GitHub Activity
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Albarafahed&theme=github-compact"/>
-</p>
+### Building. Learning. Improving.
 
----
+*Focused on becoming a better .NET Backend Developer.*
 
-# 🌐 Portfolio
-
-<p align="center">
-  <a href="https://albaradev.netlify.app/">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-24E6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/albara-csharp-developer/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:alharissyalbara@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-  </a>
-  <a href="https://github.com/Albarafahed">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>"Building reliable backend solutions, one project at a time."</i>
-</p>
+</div>
