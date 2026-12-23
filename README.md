@@ -2,23 +2,24 @@
 
   <img src="Images/github-banner.png" alt="Albara Fahed Alharissy - GitHub Banner" width="100%" />
 
-  <h1>Albara Fahed Alharissy</h1>
-  <h3>Junior C# / .NET Backend Developer</h3>
+  <br />
 
-  <p><em>Building secure, maintainable backend applications and RESTful APIs with C#, ASP.NET Core, Entity Framework Core, and SQL Server.</em></p>
+  <p>
+    <em>Building secure, maintainable backend applications and RESTful APIs with <b>C#</b>, <b>ASP.NET Core</b>, <b>EF Core</b>, and <b>SQL Server</b>.</em>
+  </p>
 
   <p>
     <a href="https://albaradev.netlify.app/">
-      <img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-0B192C?style=for-the-badge&logo=googlechrome&logoColor=06B6D4&labelColor=0B192C" alt="Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/albara-csharp-developer/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0B192C?style=for-the-badge&logo=linkedin&logoColor=06B6D4" alt="LinkedIn" />
     </a>
     <a href="https://github.com/Albarafahed">
-      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-0B192C?style=for-the-badge&logo=github&logoColor=06B6D4" alt="GitHub" />
     </a>
     <a href="mailto:alharissyalbara@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 
@@ -26,30 +27,30 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm an Information Technology student at **Al-Jazeera University**, focused on **Backend Development with C# and .NET**. I build practical systems and RESTful APIs guided by software engineering principles—prioritizing clean structure, security, and maintainability.
 
-- Building **ASP.NET Core Web APIs** and data access layers with **EF Core** & **ADO.NET**.
-- Designing relational databases in **SQL Server** and **SQLite**.
-- Applying **Clean Architecture**, **3-Tier Architecture**, and **SOLID** principles.
-- Implementing **JWT authentication**, role- & ownership-based authorization, and API security.
-- Writing reliable unit and integration tests using **xUnit** and **Moq**.
+- Building **ASP.NET Core Web APIs** and data access layers with **EF Core** & **ADO.NET**
+- Designing relational databases in **SQL Server** and **SQLite**
+- Applying **Clean Architecture**, **3-Tier Architecture**, and **SOLID** principles
+- Implementing **JWT authentication**, role- & ownership-based authorization, and API security
+- Writing reliable unit and integration tests using **xUnit** and **Moq**
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Backend & APIs
 <p>
   <img src="https://img.shields.io/badge/C%23-0B192C?style=flat-square&logo=csharp&logoColor=06B6D4" alt="C#" />
   <img src="https://img.shields.io/badge/.NET-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/EF_Core-0F766E?style=flat-square" alt="EF Core" />
-  <img src="https://img.shields.io/badge/ADO.NET-0F766E?style=flat-square" alt="ADO.NET" />
-  <img src="https://img.shields.io/badge/LINQ-0F766E?style=flat-square" alt="LINQ" />
-  <img src="https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square" alt="RESTful APIs" />
-  <img src="https://img.shields.io/badge/JWT_Authentication-0F766E?style=flat-square" alt="JWT Authentication" />
+  <img src="https://img.shields.io/badge/EF_Core-164E63?style=flat-square" alt="EF Core" />
+  <img src="https://img.shields.io/badge/ADO.NET-164E63?style=flat-square" alt="ADO.NET" />
+  <img src="https://img.shields.io/badge/LINQ-164E63?style=flat-square" alt="LINQ" />
+  <img src="https://img.shields.io/badge/RESTful_APIs-0891B2?style=flat-square" alt="RESTful APIs" />
+  <img src="https://img.shields.io/badge/JWT_Auth-0891B2?style=flat-square" alt="JWT Auth" />
 </p>
 
 ### Databases
@@ -68,26 +69,26 @@ I'm an Information Technology student at **Al-Jazeera University**, focused on *
   <img src="https://img.shields.io/badge/Git-0B192C?style=flat-square&logo=git&logoColor=06B6D4" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-0B192C?style=flat-square&logo=github&logoColor=06B6D4" alt="GitHub" />
   <img src="https://img.shields.io/badge/Visual_Studio-0B192C?style=flat-square&logo=visualstudio&logoColor=06B6D4" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/Swagger_/_OpenAPI-0B192C?style=flat-square&logo=swagger&logoColor=06B6D4" alt="Swagger" />
-  <img src="https://img.shields.io/badge/xUnit-0F766E?style=flat-square" alt="xUnit" />
-  <img src="https://img.shields.io/badge/Moq-0F766E?style=flat-square" alt="Moq" />
+  <img src="https://img.shields.io/badge/Swagger-0B192C?style=flat-square&logo=swagger&logoColor=06B6D4" alt="Swagger" />
+  <img src="https://img.shields.io/badge/xUnit-164E63?style=flat-square" alt="xUnit" />
+  <img src="https://img.shields.io/badge/Moq-164E63?style=flat-square" alt="Moq" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. TVET Licensing System
 A centralized platform for managing and licensing technical and vocational training institutes, built with **Clean Architecture** and integrating a **Windows Forms** desktop client with an **ASP.NET Core Web API** and **SQL Server**.
 
-- **Core Modules:** Institute, trainer, trainee, program, enrollment, certificate issuance, fee bonds, financial records, and reporting.
-- **Security & Control:** Individual permissions, JWT authentication, role- & ownership-based authorization, refresh tokens, and audit logging.
+- **Core Modules:** Institutes, trainers, trainees, programs, enrollments, certificates, fee bonds, financial records, and reports.
+- **Security & Control:** Individual permissions, JWT auth, role- & ownership-based authorization, refresh tokens, and audit logging.
 
 **Stack:** `C#` · `.NET 10` · `ASP.NET Core Web API` · `Windows Forms` · `EF Core` · `SQL Server` · `Clean Architecture` · `Swagger`
 
 <p>
   <a href="https://github.com/Albarafahed/TVETLicensingSystem">
-    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+    <img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
   </a>
 </p>
 
@@ -96,14 +97,14 @@ A centralized platform for managing and licensing technical and vocational train
 ### 2. Contacts Management System
 A secure contacts management solution architected with **Clean Architecture**, combining a documented **RESTful API** with a **Windows Forms** desktop client.
 
-- **Core Features:** Full CRUD operations, API client integration, centralized exception handling, and Swagger / OpenAPI docs.
+- **Core Features:** Full CRUD operations, API client integration, centralized exception handling, and Swagger / OpenAPI documentation.
 - **Security & Control:** JWT access/refresh tokens with rotation & revocation, RBAC (Admin/User), ownership-based access, rate limiting, password hashing, and paginated audit logs.
 
 **Stack:** `C#` · `.NET 10` · `ASP.NET Core Web API` · `Windows Forms` · `EF Core` · `SQL Server` · `Clean Architecture`
 
 <p>
   <a href="https://github.com/Albarafahed/ContactsSystemCleanArchitecture">
-    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+    <img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
   </a>
 </p>
 
@@ -119,25 +120,25 @@ A **3-Tier RESTful API** for managing student records with strict access control
 
 <p>
   <a href="https://github.com/Albarafahed/StudentsApiThreeTierArchitecture">
-    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+    <img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
   </a>
 </p>
 
 ---
 
-## 🎓 Academic Graduation Project
+## Academic Graduation Project
 
 ### AI-Driven Enterprise Inventory Management & Analytics System
 An enterprise inventory management and analytics platform using the **Ministry of Health** as a case study.
 
-- **Scope:** Centralized multi-warehouse and device-based inventory operations, offline-first data synchronization, analytics reporting, and AI-assisted demand forecasting & anomaly detection.
+- **Scope:** Centralized multi-warehouse and device-based inventory operations, offline-first synchronization, analytics reporting, and AI-assisted demand forecasting & anomaly detection.
 - **Planned Stack:** `C#` · `.NET 8` · `ASP.NET Core Web API` · `SQL Server` · `SQLite` · `EF Core` · `Python`
 
 <sub><b>Current Stage:</b> Analysis & System Design</sub>
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Advanced **ASP.NET Core Web API** development
 - **API security** and authorization patterns
@@ -147,18 +148,20 @@ An enterprise inventory management and analytics platform using the **Ministry o
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Albarafahed&show_icons=true&hide_border=true&bg_color=0B192C&title_color=06B6D4&icon_color=06B6D4&text_color=E2E8F0" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Albarafahed&layout=compact&hide_border=true&bg_color=0B192C&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
   <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Albarafahed&bg_color=0B192C&color=06B6D4&line=0F766E&point=FFFFFF&area=true&area_color=0F766E&hide_border=true" alt="GitHub Activity Graph" />
+    <img width="480" src="https://streak-stats.demolab.com/?user=Albarafahed&hide_border=true&background=0B192C&ring=06B6D4&fire=06B6D4&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=06B6D4&sideLabels=06B6D4&dates=94A3B8&stroke=164E63" alt="GitHub Streak" />
+
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Albarafahed&bg_color=0B192C&color=06B6D4&line=0891B2&point=FFFFFF&area=true&area_color=164E63&hide_border=true" alt="GitHub Activity Graph" />
 </div>
 
 ---
 
 <div align="center">
-  <b>Building. Learning. Improving.</b><br />
+  <b>Building · Learning · Improving</b><br />
   <sub>Focused on becoming a better .NET Backend Developer.</sub>
 </div>
