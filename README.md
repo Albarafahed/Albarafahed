@@ -2,17 +2,25 @@
 
   <img src="Images/github-banner.png" alt="Albara Fahed Alharissy - GitHub Banner" width="100%" />
 
-  # Albara Fahed Alharissy
-  ### Junior C# / .NET Backend Developer
+  <h1>Albara Fahed Alharissy</h1>
+  <h3>Junior C# / .NET Backend Developer</h3>
 
-  *Building secure, maintainable backend applications and RESTful APIs with C#, ASP.NET Core, Entity Framework Core, and SQL Server.*
+  <p><em>Building secure, maintainable backend applications and RESTful APIs with C#, ASP.NET Core, Entity Framework Core, and SQL Server.</em></p>
 
-  <br />
-
-  [[https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white]](https://albaradev.netlify.app/)
-  [[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/albara-csharp-developer/)
-  [[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Albarafahed)
-  [[https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white]](mailto:alharissyalbara@gmail.com)
+  <p>
+    <a href="https://albaradev.netlify.app/">
+      <img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/albara-csharp-developer/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Albarafahed">
+      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="mailto:alharissyalbara@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
 </div>
 
@@ -33,18 +41,22 @@ I'm an Information Technology student at **Al-Jazeera University**, focused on *
 ## 🛠️ Technical Skills
 
 ### Backend & APIs
-[https://img.shields.io/badge/C%23-0B192C?style=flat-square&logo=csharp&logoColor=06B6D4]
-[https://img.shields.io/badge/.NET-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4]
-[https://img.shields.io/badge/ASP.NET_Core-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4]
-[https://img.shields.io/badge/EF_Core-0F766E?style=flat-square]
-[https://img.shields.io/badge/ADO.NET-0F766E?style=flat-square]
-[https://img.shields.io/badge/LINQ-0F766E?style=flat-square]
-[https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square]
-[https://img.shields.io/badge/JWT_Authentication-0F766E?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/C%23-0B192C?style=flat-square&logo=csharp&logoColor=06B6D4" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-0B192C?style=flat-square&logo=dotnet&logoColor=06B6D4" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/EF_Core-0F766E?style=flat-square" alt="EF Core" />
+  <img src="https://img.shields.io/badge/ADO.NET-0F766E?style=flat-square" alt="ADO.NET" />
+  <img src="https://img.shields.io/badge/LINQ-0F766E?style=flat-square" alt="LINQ" />
+  <img src="https://img.shields.io/badge/RESTful_APIs-0F766E?style=flat-square" alt="RESTful APIs" />
+  <img src="https://img.shields.io/badge/JWT_Authentication-0F766E?style=flat-square" alt="JWT Authentication" />
+</p>
 
 ### Databases
-[https://img.shields.io/badge/SQL_Server-0B192C?style=flat-square&logo=microsoftsqlserver&logoColor=06B6D4]
-[https://img.shields.io/badge/SQLite-0B192C?style=flat-square&logo=sqlite&logoColor=06B6D4]
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-0B192C?style=flat-square&logo=microsoftsqlserver&logoColor=06B6D4" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SQLite-0B192C?style=flat-square&logo=sqlite&logoColor=06B6D4" alt="SQLite" />
+</p>
 
 > `T-SQL` · `Database Design` · `Stored Procedures` · `Entity Relationships`
 
@@ -52,12 +64,14 @@ I'm an Information Technology student at **Al-Jazeera University**, focused on *
 > `OOP` · `SOLID Principles` · `Clean Architecture` · `Layered Architecture` · `3-Tier Architecture` · `Repository Pattern` · `Unit of Work` · `Dependency Injection` · `DTOs` · `Separation of Concerns`
 
 ### Tools & Testing
-[https://img.shields.io/badge/Git-0B192C?style=flat-square&logo=git&logoColor=06B6D4]
-[https://img.shields.io/badge/GitHub-0B192C?style=flat-square&logo=github&logoColor=06B6D4]
-[https://img.shields.io/badge/Visual_Studio-0B192C?style=flat-square&logo=visualstudio&logoColor=06B6D4]
-[https://img.shields.io/badge/Swagger_/_OpenAPI-0B192C?style=flat-square&logo=swagger&logoColor=06B6D4]
-[https://img.shields.io/badge/xUnit-0F766E?style=flat-square]
-[https://img.shields.io/badge/Moq-0F766E?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/Git-0B192C?style=flat-square&logo=git&logoColor=06B6D4" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B192C?style=flat-square&logo=github&logoColor=06B6D4" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Visual_Studio-0B192C?style=flat-square&logo=visualstudio&logoColor=06B6D4" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/Swagger_/_OpenAPI-0B192C?style=flat-square&logo=swagger&logoColor=06B6D4" alt="Swagger" />
+  <img src="https://img.shields.io/badge/xUnit-0F766E?style=flat-square" alt="xUnit" />
+  <img src="https://img.shields.io/badge/Moq-0F766E?style=flat-square" alt="Moq" />
+</p>
 
 ---
 
@@ -71,7 +85,11 @@ A centralized platform for managing and licensing technical and vocational train
 
 **Stack:** `C#` · `.NET 10` · `ASP.NET Core Web API` · `Windows Forms` · `EF Core` · `SQL Server` · `Clean Architecture` · `Swagger`
 
-[[https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white]](https://github.com/Albarafahed/TVETLicensingSystem)
+<p>
+  <a href="https://github.com/Albarafahed/TVETLicensingSystem">
+    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
 
 ---
 
@@ -83,7 +101,11 @@ A secure contacts management solution architected with **Clean Architecture**, c
 
 **Stack:** `C#` · `.NET 10` · `ASP.NET Core Web API` · `Windows Forms` · `EF Core` · `SQL Server` · `Clean Architecture`
 
-[[https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white]](https://github.com/Albarafahed/ContactsSystemCleanArchitecture)
+<p>
+  <a href="https://github.com/Albarafahed/ContactsSystemCleanArchitecture">
+    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
 
 ---
 
@@ -95,7 +117,11 @@ A **3-Tier RESTful API** for managing student records with strict access control
 
 **Stack:** `C#` · `.NET 8` · `ASP.NET Core Web API` · `ADO.NET` · `SQL Server` · `3-Tier Architecture` · `xUnit` · `Moq`
 
-[[https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white]](https://github.com/Albarafahed/StudentsApiThreeTierArchitecture)
+<p>
+  <a href="https://github.com/Albarafahed/StudentsApiThreeTierArchitecture">
+    <img src="https://img.shields.io/badge/View_Repository-0F766E?style=flat-square&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
 
 ---
 
